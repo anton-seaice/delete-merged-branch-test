@@ -1,9 +1,0 @@
-name: t1-minimal-prt
-on:
-  pull_request_target:
-    types: [closed]
-jobs:
-  t1:
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo "${{ github.event.pull_request.head.ref }}"

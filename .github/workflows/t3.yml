@@ -1,9 +1,0 @@
-name: t3-pull-request
-on:
-  pull_request:
-    types: [closed]
-jobs:
-  t3:
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo "${{ github.event.pull_request.head.ref }}"
